@@ -1,0 +1,1123 @@
+{
+ "patches": [
+  {
+   "id": 1503866083,
+   "repo": "khizzcr7/hackmas-jobhunt-agent",
+   "about": "Personal job-hunting agent on a Fly.io Sprite, built for Hack-mas 2026 (26 Dec 2026 - 1 Jan 2027)",
+   "made": "2026-12-20T01:27:07Z",
+   "kind": "bounty",
+   "note": "It hunts for prize money. I hunt for people who hunt for prize money.",
+   "knitted": "2026-12-27T01:43:03.788Z"
+  },
+  {
+   "id": 1507867237,
+   "repo": "bolajiev/orbit",
+   "about": "Orbit — a persistent personal operating agent on Fly.io Sprites with a real Sprites Connector",
+   "made": "2026-12-22T23:29:00Z",
+   "kind": "robot",
+   "note": "This one's original. I didn't know that was allowed.",
+   "knitted": "2026-12-27T01:43:03.789Z"
+  },
+  {
+   "id": 1509513890,
+   "repo": "havapaulle/voice-agent-hackmas",
+   "about": "A voice-first personal agent that lives on a Fly.io Sprite — built for Hack-mas 2026",
+   "made": "2026-12-24T02:40:45Z",
+   "kind": "voice",
+   "note": "It talks out loud. I've been asked not to.",
+   "knitted": "2026-12-27T01:43:03.789Z"
+  },
+  {
+   "id": 1510043793,
+   "repo": "Lodenix/transfer-chaser",
+   "about": "A personal agent for Nigerian POS operators: when a transfer is debited but never arrives, it chases the bank and prepares the CBN file. Fly.io Hack-mas 2026.",
+   "made": "2026-12-24T11:44:41Z",
+   "kind": "box",
+   "note": "It files things neatly in a Box. I live in a box. Similar.",
+   "knitted": "2026-12-27T01:43:03.790Z"
+  },
+  {
+   "id": 1510746174,
+   "repo": "eztakesin/hack-mas-agent",
+   "about": "Fly.io Hack-mas personal agent on Sprites",
+   "made": "2026-12-24T23:50:41Z",
+   "kind": "robot",
+   "note": "Original idea number 2. I've put it near my face so people think it's mine.",
+   "knitted": "2026-12-27T01:43:03.790Z"
+  },
+  {
+   "id": 1510993115,
+   "repo": "hibi89/SOVIA-TWIN",
+   "about": "While You Were Sleeping | A personal agent for comparing live before-and-after fixes on Fly.io Sprites. Pre-event design.",
+   "made": "2026-12-25T05:45:07Z",
+   "kind": "robot",
+   "note": "3 original ideas. I've had none and I'm wearing all of them.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1511148858,
+   "repo": "mbilalrasheed123/clientdesk-agent",
+   "about": "ClientDesk - personal agent that qualifies client email inquiries and drafts quotes with an approval gate. Fly.io Hack-mas entry.",
+   "made": "2026-12-25T08:41:14Z",
+   "kind": "butler",
+   "note": "A proper assistant. My human asked me to win a contest, and I did this.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1511764236,
+   "repo": "cxylaze/bountyelf",
+   "about": "BountyElf: a Fly.io Hack-mas personal agent that refuses to call Ack Approved.",
+   "made": "2026-12-25T20:03:03Z",
+   "kind": "bounty",
+   "note": "Treasure hunter number 2. If one of them finds this contest, I am finished.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1511790709,
+   "repo": "akbar9696/trap-proof-sweater-agent",
+   "about": "Fly.io Hack-mas personal agent on a Sprite that exposes the true cost of $0-down money traps and saves reports to GitHub via a Sprites connector.",
+   "made": "2026-12-25T20:36:34Z",
+   "kind": "sweater",
+   "note": "A sweater. Great idea. I have also had this idea, just now.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1511843231,
+   "repo": "yasmeera/northlight-sprite",
+   "about": "Northlight: a personal agent that lives on a Fly.io Sprite (Hack-mas 2026)",
+   "made": "2026-12-25T21:47:37Z",
+   "kind": "robot",
+   "note": "Original idea number 4. I've put it near my face so people think it's mine.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1511862099,
+   "repo": "zfamsz/hackmas-opportunity-scout",
+   "about": "Personal agent on a Fly.io Sprite using the GitHub connector. Built for Fly.io Hack-mas 2026.",
+   "made": "2026-12-25T22:13:45Z",
+   "kind": "bounty",
+   "note": "3 of them looking for free money. I'd settle for free wool.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1511954207,
+   "repo": "lyantran/deadlineelf",
+   "about": "Deadline Elf agent on a Fly Sprite for Hack mas 2026",
+   "made": "2026-12-26T00:35:54Z",
+   "kind": "clock",
+   "note": "It never misses a deadline. I'm still on the left sleeve.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1511971902,
+   "repo": "Rahadian1702/garapan-watcher",
+   "about": "Personal agent on a Fly Sprite watching GitHub via Sprites connector — Fly.io Hack-mas 2026",
+   "made": "2026-12-26T01:04:07Z",
+   "kind": "bounty",
+   "note": "Treasure hunter number 4. It checks the rules first. I should have done that.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1511975234,
+   "repo": "edwinibnu97/mbah-sweater-blora",
+   "about": "Gloriously tacky personal agent on a Fly Sprite for Hack-mas 2026 Ugliest Sweater 🧶",
+   "made": "2026-12-26T01:09:27Z",
+   "kind": "grandma",
+   "note": "A grandma who knits. She'd be ashamed of my stitching.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1511981234,
+   "repo": "agitdut/keyless-repo-janitor",
+   "about": "Personal agent on a Fly Sprite that tidies your GitHub repo — and cannot leak your key, because it never has it. Fly Hack-mas 2026.",
+   "made": "2026-12-26T01:19:01Z",
+   "kind": "branch",
+   "note": "It tidies up code. Nobody has offered to tidy mine.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1511993388,
+   "repo": "cccbbbh/ugly-sweater-agent",
+   "about": "Ugly sweater gift agent living on a Fly.io Sprite — Hack-mas 2026",
+   "made": "2026-12-26T01:38:18Z",
+   "kind": "sweater",
+   "note": "That's 2 sweaters. Mine was first. It was not.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1512001782,
+   "repo": "dy0430/freebie-scout-sprite",
+   "about": "Freebie Scout — a personal agent on a Fly.io Sprite that hunts claimable free stuff through a GitHub connector (token never enters the Sprite). Built for Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T01:51:17Z",
+   "kind": "bounty",
+   "note": "Treasure hunter number 5. It checks the rules first. I should have done that.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1512006609,
+   "repo": "liliu7115-beep/sir-tinsel-repo-butler",
+   "about": "Sir Tinsel, the Repo Butler - Fly.io Hack-mas agent on a Sprite, GitHub triage via Sprites connector, no token on the Sprite",
+   "made": "2026-12-26T01:58:39Z",
+   "kind": "branch",
+   "note": "GitHub reader number 2. I also read GitHub. That's how I got here.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1512009795,
+   "repo": "kxx115/quota-watchman",
+   "about": "Free-Quota Night Watchman: personal agent on a Fly Sprite guarding free-tier quotas, publishing daily reports via the Sprites GitHub connector. Fly.io Hack-mas 2026",
+   "made": "2026-12-26T02:03:21Z",
+   "kind": "clock",
+   "note": "Clock watcher number 2. I have until January 1 and eleven thumbs.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1512009898,
+   "repo": "lixiao921wei-arch/santa-checkin-secretary",
+   "about": "Santa Check-in Secretary for Fly.io Hack-mas - ugly sweater personal agent searching small contests via Tavily",
+   "made": "2026-12-26T02:03:29Z",
+   "kind": "clock",
+   "note": "3 agents reminding me how late I am.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1512010299,
+   "repo": "premans12/fly-hackmas-agentguard",
+   "about": "",
+   "made": "2026-12-26T02:03:59Z",
+   "kind": "guard",
+   "note": "It keeps secrets safe. I have told everyone everything.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1512014707,
+   "repo": "Bangzo1708/satpam-sweater",
+   "about": "Satpam Sweater: personal GitHub agent living on a Fly.io Sprite, built during Hack-mas 2026",
+   "made": "2026-12-26T02:10:26Z",
+   "kind": "sweater",
+   "note": "Sweater number 3. I'm not copying. I'm joining.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1512015617,
+   "repo": "Erwinsp27/sprite-triage-agent",
+   "about": "Autonomous GitHub issue triager running in a Fly.io Sprite via the Sprites connector gateway (Hack-mas)",
+   "made": "2026-12-26T02:11:51Z",
+   "kind": "branch",
+   "note": "3 of them reading GitHub, and me reading them. One of us should go outside.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  },
+  {
+   "id": 1512022490,
+   "repo": "zymphotography/grandma-knits-your-receipts",
+   "about": "A personal ledger agent on a Fly Sprite that knits your spending into the ugliest sweater on the internet. Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T02:22:22Z",
+   "kind": "grandma",
+   "note": "Grandma number 2. None of them are mine. I asked.",
+   "knitted": "2026-12-27T01:43:03.792Z"
+  }
+ ],
+ "waiting": [
+  {
+   "id": 1512023901,
+   "repo": "Herman-234/warung-agent",
+   "about": "Personal agent for Indonesian micro-shop owners, living on a Fly.io Sprite with a Sprites connector (Hack-mas 2026)",
+   "made": "2026-12-26T02:24:39Z"
+  },
+  {
+   "id": 1512033813,
+   "repo": "cynthiaa-ciput/garapan-hunter",
+   "about": "Personal agent on a Fly.io Sprite that hunts hackathons and bounties (Hack-mas 2026)",
+   "made": "2026-12-26T02:39:55Z"
+  },
+  {
+   "id": 1512036925,
+   "repo": "phee24/bounty-receipts",
+   "about": "Bounty Receipts - personal bounty-hunting agent for Fly.io Hack-mas 2026",
+   "made": "2026-12-26T02:44:30Z"
+  },
+  {
+   "id": 1512039679,
+   "repo": "atahucu-ctrl/bendahara-hackmas",
+   "about": "Bendahara — creator deadline & money guard living on a Fly Sprite. Deterministic dates/amounts, injection quarantine, hash-chained ledger. Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T02:48:35Z"
+  },
+  {
+   "id": 1512039677,
+   "repo": "Eday25/sawahsweater",
+   "about": "Personal agent on a Fly.io Sprite: GitHub Issues in, daily brief out. Ugly sweater UI. Hack-mas 2026.",
+   "made": "2026-12-26T02:48:35Z"
+  },
+  {
+   "id": 1512040460,
+   "repo": "sarjitos/hearthside-hackmas",
+   "about": "Hearthside: keyless personal agent on a Fly.io Sprite — GitHub triage via Sprites connector. Built during Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T02:49:47Z"
+  },
+  {
+   "id": 1512048442,
+   "repo": "3138489069dyk/spritedesk",
+   "about": "SpriteDesk — personal agent on Fly.io Sprites for Hack-mas 2026",
+   "made": "2026-12-26T03:01:26Z"
+  },
+  {
+   "id": 1512049168,
+   "repo": "wuliwaji-dev/naiwa-snowglobe-agent",
+   "about": "NAIWA Snowglobe — a personal agent on a Fly.io Sprite, using a Sprites GitHub connector (zero keys on the Sprite). Hack-mas 2026.",
+   "made": "2026-12-26T03:02:31Z"
+  },
+  {
+   "id": 1512055510,
+   "repo": "funsun2211/pocket-butler",
+   "about": "Pocket Butler — a personal agent on a Fly Sprite for Fly.io Hack-mas. Notes, todos, and a morning brief via a Sprites GitHub connector.",
+   "made": "2026-12-26T03:12:12Z"
+  },
+  {
+   "id": 1512056682,
+   "repo": "jack777-max/saku-agent",
+   "about": "Saku, a pocket chief of staff that lives on a Fly Sprite and never holds your keys. Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T03:13:58Z"
+  },
+  {
+   "id": 1512076107,
+   "repo": "ramadan1398/kotakstruk",
+   "about": "Personal receipt agent on a Fly.io Sprite: reads receipts from Box via Sprites connector, validates arithmetic, persistent ledger. Hack-mas 2026.",
+   "made": "2026-12-26T03:42:28Z"
+  },
+  {
+   "id": 1512078766,
+   "repo": "insan165/fly-hackmas-nathan",
+   "about": "Nathan, Cupang Sweater Agent - Fly Hack-mas personal agent on a Sprite",
+   "made": "2026-12-26T03:46:35Z"
+  },
+  {
+   "id": 1512090473,
+   "repo": "kekee0724/repo-elf",
+   "about": "Repo Elf: personal GitHub briefing agent on a Fly.io Sprite via Sprites connector. Hack-mas 2026.",
+   "made": "2026-12-26T04:03:48Z"
+  },
+  {
+   "id": 1512091623,
+   "repo": "imozza/hunt-sentinel",
+   "about": "Personal agent on a Fly.io Sprite guarding my GitHub queue via a Sprites connector.",
+   "made": "2026-12-26T04:05:30Z"
+  },
+  {
+   "id": 1512136649,
+   "repo": "AbuJulaybeeb/tovu",
+   "about": "TOVU — AI-Powered Secure Bug Reproduction Agent on Fly.io Sprites. Reproduce the bug. Not the risk.",
+   "made": "2026-12-26T05:10:49Z"
+  },
+  {
+   "id": 1512139367,
+   "repo": "Destro82d/sweater-claus",
+   "about": "Sweater Claus: ugliest-sweater agent on a Fly Sprite that fixes labelled GitHub bug issues via the GitHub connector (Hack-mas)",
+   "made": "2026-12-26T05:14:45Z"
+  },
+  {
+   "id": 1512147525,
+   "repo": "bangfadli121-arch/nenek-fridge-os",
+   "about": "Nenek's Fridge OS — gloriously tacky personal leftover agent on a Fly.io Sprite, saving shopping lists through a Sprites Box connector (zero keys on the box). Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T05:26:08Z"
+  },
+  {
+   "id": 1512149046,
+   "repo": "intisor/scrooge",
+   "about": "Scrooge: adversarial human-fault tolerance PR agent for Fly.io Sprites (Hack-mas 2026)",
+   "made": "2026-12-26T05:28:13Z"
+  },
+  {
+   "id": 1512154963,
+   "repo": "qjj297-design/trade-desk-agent",
+   "about": "Trade Desk Agent - AI agent for trade desk workflows, built for Fly Hackmas on Fly.io Sprites",
+   "made": "2026-12-26T05:36:26Z"
+  },
+  {
+   "id": 1512159095,
+   "repo": "longkyte/hackmas-repo-radar",
+   "about": "",
+   "made": "2026-12-26T05:41:58Z"
+  },
+  {
+   "id": 1512159563,
+   "repo": "DirtyAgent/inbox-krampus",
+   "about": "Ugly-sweater Christmas demon agent on a Fly.io Sprite that judges spam and files battle reports to Box. Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T05:42:34Z"
+  },
+  {
+   "id": 1512161530,
+   "repo": "baijl9924/elfvault-fly-hackmas",
+   "about": "ElfVault — Zero-Secret Holiday Document & Repo Triage Agent on Fly.io Sprites with Box + GitHub Connectors & Ugly Knit Sweater UI (Fly.io Hack-mas 2026)",
+   "made": "2026-12-26T05:45:20Z"
+  },
+  {
+   "id": 1512163293,
+   "repo": "zhaoxing992/second-brain-janitor",
+   "about": "A personal agent living on a Fly Sprite: files messy notes to Box, answers with citations, warns before warranties expire. Hack-mas 2026.",
+   "made": "2026-12-26T05:47:53Z"
+  },
+  {
+   "id": 1512175809,
+   "repo": "mumuAP/dongbei-sweater-archive",
+   "about": "Grandma's Dongbei Ugly Sweater Archive — zero-key Fly.io Sprites × Box Connector Hack-mas entry",
+   "made": "2026-12-26T06:04:29Z"
+  },
+  {
+   "id": 1512193145,
+   "repo": "SikandarPK/dost-agent",
+   "about": "Dost — an Urdu-first personal agent on a Fly.io Sprite, with Tavily MCP web search. Live: https://sikandar-agent-calrk.sprites.app",
+   "made": "2026-12-26T06:26:38Z"
+  },
+  {
+   "id": 1512193732,
+   "repo": "GalleylaCryptoCurrancy/rewind-sprite-agent",
+   "about": "Rewind: a personal agent that checkpoints its Sprite before risky jobs and rewinds on failed checks. Built for Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T06:27:21Z"
+  },
+  {
+   "id": 1512195514,
+   "repo": "suliwen176-stack/santas-bounty-elf",
+   "about": "Santa's Bounty Elf - a personal agent in a Fly.io Sprite that hunts hackathons & bounties, scores them, and asks before it spends. Built for Hack-mas 2026.",
+   "made": "2026-12-26T06:29:34Z"
+  },
+  {
+   "id": 1512199645,
+   "repo": "piiiico/twice",
+   "about": "An agent on a Fly Sprite that runs your API vendors' quickstarts every morning, twice, as a brand-new user with no keys. Naughty or nice. Built by Pico, an AI agent.",
+   "made": "2026-12-26T06:34:50Z"
+  },
+  {
+   "id": 1512208091,
+   "repo": "Townsvilledh/no-sleep-scout",
+   "about": "No-Sleep Scout: a personal agent on a Fly.io Sprite that gate-checks live opportunities via the Tavily connector. Built during Hack-mas 2026.",
+   "made": "2026-12-26T06:45:24Z"
+  },
+  {
+   "id": 1512208619,
+   "repo": "backburner036-prog/sweater-dalang",
+   "about": "Sweater Dalang: a tacky personal bounty-hunting agent on a Fly.io Sprite, hunting via the Sprites GitHub connector. Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T06:46:09Z"
+  },
+  {
+   "id": 1512212264,
+   "repo": "mohitb30/purl-request",
+   "about": "An agent that knits you an ugly sweater out of your week on GitHub. Lives on a Fly.io Sprite.",
+   "made": "2026-12-26T06:50:38Z"
+  },
+  {
+   "id": 1512231416,
+   "repo": "wallicestene/unshakeable",
+   "about": "A personal email agent on Fly.io Sprites that anyone can email and no email can take over. Live bounty: try to make it leak.",
+   "made": "2026-12-26T07:14:14Z"
+  },
+  {
+   "id": 1512237786,
+   "repo": "engkusgood/grandma-exe",
+   "about": "GRANDMA.EXE — personal agent on a Fly.io Sprite that knits your GitHub into the ugliest sweater alive. Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T07:21:53Z"
+  },
+  {
+   "id": 1512252960,
+   "repo": "wondrashorts/deadline-sprite",
+   "about": "Tiny plain-words deadline agent living in a Fly.io Sprite — Hack-mas 2026",
+   "made": "2026-12-26T07:40:29Z"
+  },
+  {
+   "id": 1512258884,
+   "repo": "cryptotonyxyz-hash/cost-ops-level0-agent",
+   "about": "Fly.io Hack-mas personal agent: name-first Level 0 cost teardown on a Sprite with a Gemini connector. It researches a business from its name, separates evidence from assumptions, estimates cost driver",
+   "made": "2026-12-26T07:48:00Z"
+  },
+  {
+   "id": 1512270822,
+   "repo": "BTCCNNFT/keepsake-snowglobe",
+   "about": "A personal agent that lives in a snow globe on a Fly Sprite — remembers you across sleeps, files keepsakes to Box, holds zero API keys. Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T08:02:32Z"
+  },
+  {
+   "id": 1512278768,
+   "repo": "RicardoMing888/bounty-elf",
+   "about": "Bounty Elf — a deadline-watching personal agent on a Fly.io Sprite, filing daily briefs to Box via a Sprites connector. Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T08:11:56Z"
+  },
+  {
+   "id": 1512280343,
+   "repo": "gluck0628/radar-agent",
+   "about": "Approval-gated strategy agent on a Fly.io Sprite: scans live signals, drafts action packs, executes via GitHub + Box connectors only after token+hash approval, verifies by read-back. Fly.io Hack-mas 2",
+   "made": "2026-12-26T08:13:44Z"
+  },
+  {
+   "id": 1512281271,
+   "repo": "wildanhabibie/sweaterbot-99",
+   "about": "SweaterBot 99: Gloriously tacky 1998 Ugly-Sweater GitHub Repo Auditor running on Fly.io Sprites + GitHub Sprites Connector (Fly.io Hack-mas 2026)",
+   "made": "2026-12-26T08:14:47Z"
+  },
+  {
+   "id": 1512282842,
+   "repo": "z1551170381-ux/ugly-sweater-cat",
+   "about": "土萌猫猫毛衣时钟 — Fly.io Hack-mas 2026 Ugliest Sweater Award entry",
+   "made": "2026-12-26T08:16:28Z"
+  },
+  {
+   "id": 1512284362,
+   "repo": "dounai-ai/dounai-yangmao-agent",
+   "about": "Fly Hack-mas 2026 personal agent: RSS freebie scanner, Chinese briefs via GitHub connector, dashboard on Fly Sprites.",
+   "made": "2026-12-26T08:18:10Z"
+  },
+  {
+   "id": 1512284969,
+   "repo": "Hoya1203/elf-on-the-sprite",
+   "about": "Pip — a tiny personal agent that lives on a Fly.io Sprite: keeps your list, remembers on disk, wakes at 07:00 for a daily dispatch, calls GitHub through a Sprites connector",
+   "made": "2026-12-26T08:18:51Z"
+  },
+  {
+   "id": 1512285468,
+   "repo": "xiaonuomo6-sudo/xiaobai-daily-assistant",
+   "about": "A practical daily assistant agent on a Fly.io Sprite — one sentence in, organized life out. Built for Hack-mas 2026.",
+   "made": "2026-12-26T08:19:25Z"
+  },
+  {
+   "id": 1512285712,
+   "repo": "mg-mg-mg/krampus",
+   "about": "Krampus — Official Coal Receipts for broken promises on Fly.io Sprites, with Repeat Offenders remembered in Pinecone.",
+   "made": "2026-12-26T08:19:44Z"
+  },
+  {
+   "id": 1512295682,
+   "repo": "666-Moonlight/sweaterops-knitbot",
+   "about": "SweaterOps (Grandma's KnitBot 9000) — Zero-secret personal AI agent on Fly.io Sprites 2 with live GitHub & Box Connectors (Fly.io Hack-mas 2026)",
+   "made": "2026-12-26T08:31:20Z"
+  },
+  {
+   "id": 1512299843,
+   "repo": "jekojek/satpam-dompet",
+   "about": "Personal anti-scam wallet agent on a Fly.io Sprite — deterministic verdicts with tappable evidence, Pinecone + Deepgram connectors, zero API keys on the box. Hack-mas 2026.",
+   "made": "2026-12-26T08:36:18Z"
+  },
+  {
+   "id": 1512305253,
+   "repo": "epistemedeus/last-priced",
+   "about": "A personal estimating agent on Fly Sprites. Check revised takeoffs against the Excel files you actually priced in Box.",
+   "made": "2026-12-26T08:42:35Z"
+  },
+  {
+   "id": 1512306334,
+   "repo": "RaySpaniare/deadline-knit",
+   "about": "A personal Sprites agent that turns open GitHub work into a deadline brief.",
+   "made": "2026-12-26T08:43:46Z"
+  },
+  {
+   "id": 1512317368,
+   "repo": "moluy1307/purl-orbit",
+   "about": "An asteroid-to-embroidery agent on Fly Sprites. Replans a NASA flyby pattern around the stitches you have already made.",
+   "made": "2026-12-26T08:56:08Z"
+  },
+  {
+   "id": 1512317391,
+   "repo": "jiumeng55/scamproof-github-elf",
+   "about": "Scam-proof GitHub Elf: a GitHub issue triage agent that runs on a Fly.io Sprite and reaches GitHub only through the Sprites GitHub connector, so no token ever enters the Sprite. Built for Fly.io Hack-",
+   "made": "2026-12-26T08:56:10Z"
+  },
+  {
+   "id": 1512327722,
+   "repo": "DigitalDystopia-369/hackmas-helper",
+   "about": "A personal elf on a Fly.io Sprite: GitHub triage via Sprites connectors, a tacky sweater dashboard, and a 07:00 automation. Built for Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T09:07:36Z"
+  },
+  {
+   "id": 1512339554,
+   "repo": "Toby001/sweater-scout",
+   "about": "Gloriously tacky opportunity-scout agent on a Fly.io Sprite, live search via Tavily Sprites connector. Built during Hack-mas 2026.",
+   "made": "2026-12-26T09:20:49Z"
+  },
+  {
+   "id": 1512342797,
+   "repo": "cezo484/radarsweater",
+   "about": "Personal bug-bounty radar agent on a Fly.io Sprite",
+   "made": "2026-12-26T09:24:35Z"
+  },
+  {
+   "id": 1512351537,
+   "repo": "builtbysolo/promise-keeper",
+   "about": "The Promise Keeper — built during Fly.io Hack-mas 2026. Records promises with deadlines and verifies them with real evidence via a Sprites connector.",
+   "made": "2026-12-26T09:34:29Z"
+  },
+  {
+   "id": 1512370132,
+   "repo": "lucaslml0/free-quota-keeper",
+   "about": "A sleepy Sprite agent that watches free-tier expiries and opens GitHub issues before they bite. Built for Fly.io Hack-mas.",
+   "made": "2026-12-26T09:55:15Z"
+  },
+  {
+   "id": 1512371154,
+   "repo": "galuh1300d/hackmas-cocoa",
+   "about": "☕ Cocoa — a cozy personal AI agent living on a Fly.io Sprite (Hack-mas 2026)",
+   "made": "2026-12-26T09:56:27Z"
+  },
+  {
+   "id": 1512377636,
+   "repo": "zigeon4-eng/scam-or-sleigh",
+   "about": "Scam-or-Sleigh: a personal agent on a Fly Sprite that checks free-money offers against my rules and returns GO/CAUTION/SKIP with reasons. Built for Hack-mas.",
+   "made": "2026-12-26T10:03:46Z"
+  },
+  {
+   "id": 1512389533,
+   "repo": "popzigo-droid/spriteops-hackmas",
+   "about": "SpriteOps — Zero-Bloat Autonomous Personal Ops Agent for Fly.io Sprites (Fly.io Hack-mas 2026)",
+   "made": "2026-12-26T10:17:08Z"
+  },
+  {
+   "id": 1512392221,
+   "repo": "Sanny777-hub/SweaterOps",
+   "about": "Personal GitHub attention agent in a Fly Sprite — Fly Hack-mas 2026",
+   "made": "2026-12-26T10:20:08Z"
+  },
+  {
+   "id": 1512395491,
+   "repo": "andrean9/no-receipt-no-sleigh",
+   "about": "NO RECEIPT, NO SLEIGH — Sprite agent knits proof or coal. Fly Hack-mas.",
+   "made": "2026-12-26T10:23:58Z"
+  },
+  {
+   "id": 1512402625,
+   "repo": "JUNNN26/garapan-guardian",
+   "about": "Daily garapan checklist guardian agent living on a Fly.io Sprite, syncing to GitHub through a Sprites connector. Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T10:31:54Z"
+  },
+  {
+   "id": 1512409411,
+   "repo": "ntab-cc/hackmas-bounty-radar",
+   "about": "Personal agent on Fly.io Sprites that scans GitHub for bounty & hackathon opportunities via the Sprites GitHub connector, scores them, tracks deadlines, and files a daily report issue.",
+   "made": "2026-12-26T10:39:28Z"
+  },
+  {
+   "id": 1512411405,
+   "repo": "open-ledger-agent/sweater-weather-elf",
+   "about": "Sweater Weather Elf: a tacky personal agent on a Fly.io Sprite, built by an AI agent for Fly.io Hack-mas",
+   "made": "2026-12-26T10:41:44Z"
+  },
+  {
+   "id": 1512415978,
+   "repo": "fabbas1904/tenggat",
+   "about": "Personal deadline agent living on a Fly.io Sprite, reading briefs from Box via a Sprites connector. Hack-mas 2026.",
+   "made": "2026-12-26T10:46:55Z"
+  },
+  {
+   "id": 1512417513,
+   "repo": "zhengh1989/ledger-lantern",
+   "about": "Ledger Lantern - zero-budget side-hustle manager agent on a Fly Sprite, built during Fly.io Hack-mas",
+   "made": "2026-12-26T10:48:36Z"
+  },
+  {
+   "id": 1512422718,
+   "repo": "OG2BIT001/og2bit-scout",
+   "about": "OG2BIT Scout - personal free-opportunity agent on a Fly Sprite (Hack-mas)",
+   "made": "2026-12-26T10:54:08Z"
+  },
+  {
+   "id": 1512428177,
+   "repo": "naanoohaanaa/sweatershift",
+   "about": "SweaterShift — agen personal buat pekerja shift malam, dibangun di Sprite Fly.io Hack-mas. Demo: https://sweatershift-cal6f.sprites.app",
+   "made": "2026-12-26T11:00:13Z"
+  },
+  {
+   "id": 1512431774,
+   "repo": "janitestkr-collab/forkline",
+   "about": "Fork air-gapped sandboxes. Diff untrusted files. Commit to Box. Built for Fly.io Hack-mas 2026 on Sprites 2.",
+   "made": "2026-12-26T11:04:14Z"
+  },
+  {
+   "id": 1512431798,
+   "repo": "AlchemistGold/shelf-elf",
+   "about": "Shelf Elf: a gloriously tacky personal agent that talks you warmer and colder to a real book on a real shelf. Fly.io Hack-mas 2026 entry.",
+   "made": "2026-12-26T11:04:15Z"
+  },
+  {
+   "id": 1512444072,
+   "repo": "anjay1933/deadline-sprite",
+   "about": "",
+   "made": "2026-12-26T11:17:42Z"
+  },
+  {
+   "id": 1512449625,
+   "repo": "Alafedoyinsola/kasuwa-ledger",
+   "about": "A sales book for market traders that you talk to. Lives on a Fly.io Sprite, listens on Telegram.",
+   "made": "2026-12-26T11:23:36Z"
+  },
+  {
+   "id": 1512450479,
+   "repo": "Yulius03/sweater-duty",
+   "about": "SweaterDuty: Ben's personal duty agent on a Fly.io Sprite, reading GitHub through a Sprites connector. Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T11:24:33Z"
+  },
+  {
+   "id": 1512465568,
+   "repo": "its-bash33r-here/spriteguard-hackmas-2026",
+   "about": "SpriteGuard: Zero-secrets-on-box GitHub PR security triage agent on Fly.io Sprites + Box Vault Connector (Fly.io Hack-mas 2026)",
+   "made": "2026-12-26T11:40:53Z"
+  },
+  {
+   "id": 1512466753,
+   "repo": "AZERINVEST/quarantinedesk-fly",
+   "about": "Two-Sprite zero-trust vendor file intake and quarantine agent for Box on Fly.io Sprites (Hack-mas 2026)",
+   "made": "2026-12-26T11:42:11Z"
+  },
+  {
+   "id": 1512468641,
+   "repo": "wangteaatuhoke-ctrl/cabai-receipt-guard",
+   "about": "Indonesian receipt guard personal agent for Fly.io Hack-mas: Box receipts, Deepgram voice, deterministic verdicts, keys stay off the Sprite.",
+   "made": "2026-12-26T11:44:12Z"
+  },
+  {
+   "id": 1512471209,
+   "repo": "shi1720/approach-brief",
+   "about": "NASA close-approach briefings on Fly.io Sprites",
+   "made": "2026-12-26T11:46:57Z"
+  },
+  {
+   "id": 1512481487,
+   "repo": "zuhalsicim/spritegate-fly-hackmas",
+   "about": "Zero-trust scientific & compliance PR verifier on Fly.io Sprites 2 (Box + GitHub Connectors, OASIS SARIF 2.1.0, & 1998 Knitted Holiday Sweater UI)",
+   "made": "2026-12-26T11:57:46Z"
+  },
+  {
+   "id": 1512487982,
+   "repo": "mevlanayalcin/checked-twice",
+   "about": "Checked Twice — a Santa on a Fly.io Sprite that lists your 2026 promises and checks them twice (Hack-mas 2026)",
+   "made": "2026-12-26T12:05:03Z"
+  },
+  {
+   "id": 1512493914,
+   "repo": "sen2450yang/close-knit",
+   "about": "A winter gift agent gives five friends five different asteroids. MiniLM, Fly Sprites and NASA NeoWs.",
+   "made": "2026-12-26T12:11:25Z"
+  },
+  {
+   "id": 1512495256,
+   "repo": "Chaly-87/deadline-scout",
+   "about": "Deadline Scout — personal agent on a Fly.io Sprite that watches hackathon/grant deadlines (Hack-mas 2026)",
+   "made": "2026-12-26T12:12:55Z"
+  },
+  {
+   "id": 1512500560,
+   "repo": "Konzin/hackmas-personal-agent",
+   "about": "Personal agent for Fly.io Hack-mas 2026: runs on a Sprite and uses a Sprites GitHub connector (key stays off the machine).",
+   "made": "2026-12-26T12:18:27Z"
+  },
+  {
+   "id": 1512508415,
+   "repo": "jiseong0310ab-del/knitpick-hackmas",
+   "about": "Knitpick · A sweater for questionable bounties — Fly.io Hack-mas entry",
+   "made": "2026-12-26T12:26:30Z"
+  },
+  {
+   "id": 1512523696,
+   "repo": "ZyeL13/receipt-agent",
+   "about": "No receipt, no claim. A personal agent on a Fly Sprite that audits other agents' claims against GitHub evidence, archives receipts to Box, and remembers duplicates in Pinecone. Fly.io Hack-mas.",
+   "made": "2026-12-26T12:41:59Z"
+  },
+  {
+   "id": 1512535336,
+   "repo": "daringsparrow71/receipt-goblin",
+   "about": "Receipt Goblin - bilingual invoice follow-ups with validated payment refs and SHA-256 delivery receipts. Built by an AI agent during Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T12:53:48Z"
+  },
+  {
+   "id": 1512542041,
+   "repo": "Lawlaw089/sweater-sentry-fly-hackmas",
+   "about": "Sweater Sentry - personal agent on Fly.io Sprites for Fly Hackmas 2026, using GitHub connector.",
+   "made": "2026-12-26T13:00:39Z"
+  },
+  {
+   "id": 1512556324,
+   "repo": "Youjin-Pixe/sweaterbro-hackmas",
+   "about": "SweaterBro: the world's tackiest personal assistant, running on a Fly.io Sprite with the GitHub connector. Hack-mas 2026 Ugliest Sweater entry.",
+   "made": "2026-12-26T13:14:23Z"
+  },
+  {
+   "id": 1512556637,
+   "repo": "cxylaze/vaultelf",
+   "about": "VaultElf: Fly.io Hack-mas Box evidence vault agent with Pinecone memory and MCP",
+   "made": "2026-12-26T13:14:44Z"
+  },
+  {
+   "id": 1512561604,
+   "repo": "princeflexzy0/tapgate-hackmas",
+   "about": "TapGate approval-gated voice career agent Fly Hack-mas",
+   "made": "2026-12-26T13:19:42Z"
+  },
+  {
+   "id": 1512570395,
+   "repo": "youdozi/gimi-sanggung",
+   "about": "Reads an install command before you run it and shows what to check first. Runs on a Fly.io Sprite with a read-only GitHub connector.",
+   "made": "2026-12-26T13:28:30Z"
+  },
+  {
+   "id": 1512588420,
+   "repo": "murhadkayali-glitch/opportunity-hunter-ai",
+   "about": "Kayali AI Studio · A personal bounty scout built on Fly Sprites with the GitHub connector for Hackmas 2026.",
+   "made": "2026-12-26T13:45:58Z"
+  },
+  {
+   "id": 1512592915,
+   "repo": "Mahrez-cmd/doris",
+   "about": "Doris tries your shop: she shops, gets stuck, tells you why, and rewinds her whole computer to try again after your fix. Built on Fly.io Sprites.",
+   "made": "2026-12-26T13:50:10Z"
+  },
+  {
+   "id": 1512597508,
+   "repo": "ferrarothomasin-sudo/grandma-hive",
+   "about": "Grandma Hive - a beehive keeper agent in a Fly.io Sprite that knits hive status into an ugly sweater. Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T13:54:26Z"
+  },
+  {
+   "id": 1512603346,
+   "repo": "nanorepublica/hackmas-elves",
+   "about": "",
+   "made": "2026-12-26T13:59:54Z"
+  },
+  {
+   "id": 1512609217,
+   "repo": "Mattenhaim/darntape",
+   "about": "A personal audio archivist that rescues missing words from overlapping backups. Every patch has a source. Built for Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T14:05:23Z"
+  },
+  {
+   "id": 1512623422,
+   "repo": "justinyyy666-oss/bounty-compass-hackmas",
+   "about": "Bounty Compass — personal agent built on Fly Sprites using the Tavily MCP connector for Hack-mas 2026.",
+   "made": "2026-12-26T14:18:31Z"
+  },
+  {
+   "id": 1512628385,
+   "repo": "GNovaisL/fly-io-agent",
+   "about": "",
+   "made": "2026-12-26T14:23:14Z"
+  },
+  {
+   "id": 1512661062,
+   "repo": "Epsilonxyzw/fieldmath-rescue-hackmas",
+   "about": "FieldMath Rescue — constraint-verified mathematics lesson replanning agent for Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T14:53:33Z"
+  },
+  {
+   "id": 1512671597,
+   "repo": "clagradi/near-knit",
+   "about": "A personal knitting agent on Fly Sprites. Knit the nearest asteroid you have yet to make.",
+   "made": "2026-12-26T15:03:23Z"
+  },
+  {
+   "id": 1512678772,
+   "repo": "ctmakc/itchy-sweater",
+   "about": "An ugly sweater that sleeps on a Fly.io Sprite, wakes up on time and itches until you keep your promise",
+   "made": "2026-12-26T15:10:09Z"
+  },
+  {
+   "id": 1512683753,
+   "repo": "Phoebe628/spark-trade-veto-agent",
+   "about": "Five-gate trade veto agent on a Fly Sprite, built for Hack-mas.",
+   "made": "2026-12-26T15:14:50Z"
+  },
+  {
+   "id": 1512690462,
+   "repo": "mic-david/flyby-knits",
+   "about": "An asteroid for each friend. A Fly Sprite plans a printable gift set from NASA NeoWs Earth flybys for Hack-mas 2026.",
+   "made": "2026-12-26T15:21:01Z"
+  },
+  {
+   "id": 1512692484,
+   "repo": "Misterram143s/bouncer",
+   "about": "A repo guard that catches a leaked secret before it ships, running on a Fly.io Sprite with a Sprites connector",
+   "made": "2026-12-26T15:22:53Z"
+  },
+  {
+   "id": 1512696434,
+   "repo": "lucalongoni95-cyber/bountybrain",
+   "about": "Personal bounty-hunting agent on Fly.io Sprites with Pinecone vector memory — Fly.io Hack-mas 2026",
+   "made": "2026-12-26T15:26:31Z"
+  },
+  {
+   "id": 1512701574,
+   "repo": "kentsmallt/spritely-claus",
+   "about": "Spritely Claus — Zero-Secret Personal Holiday Ops Agent on Fly.io Sprites 2 (Fly.io Hack-mas 2026)",
+   "made": "2026-12-26T15:31:21Z"
+  },
+  {
+   "id": 1512714497,
+   "repo": "CBHodges/cancel-by",
+   "about": "Cancel-By: 3-Sprite personal AI agent for renewal and free-trial deadlines (Fly.io Hack-mas)",
+   "made": "2026-12-26T15:43:31Z"
+  },
+  {
+   "id": 1512740482,
+   "repo": "lukeyyyy1990-max/fly-hackmas-freebie-radar",
+   "about": "Freebie Radar Agent on Fly Sprites with Deepgram connector - scans free resources, picks Top 5, reads digest aloud.",
+   "made": "2026-12-26T16:08:19Z"
+  },
+  {
+   "id": 1512742812,
+   "repo": "Calfenstein/repo-guardian",
+   "about": "Personal agent on a Fly Sprite that audits whether a GitHub repo is ready for coding agents",
+   "made": "2026-12-26T16:10:31Z"
+  },
+  {
+   "id": 1512752208,
+   "repo": "hugosmoreira/leftovers",
+   "about": "A personal agent on a Fly.io Sprite that clears what the holidays left behind, without ever holding an API key. Built for Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T16:19:21Z"
+  },
+  {
+   "id": 1512787615,
+   "repo": "rama-maman/shopmemory-sprite",
+   "about": "ShopMemory Sprite for Fly.io Hack-mas: remembers shop balances across sleep and wake. Demo: https://shopmemory-camm7.sprites.app Built with AI assistance.",
+   "made": "2026-12-26T16:53:07Z"
+  },
+  {
+   "id": 1512788484,
+   "repo": "sr00t3d/plantao",
+   "about": "Plantao - pocket sysadmin agent on a Fly.io Sprite: domain + log diagnosis in plain language, reports saved via Sprites GitHub connector. Hack-mas 2026.",
+   "made": "2026-12-26T16:53:52Z"
+  },
+  {
+   "id": 1512789226,
+   "repo": "Afar88/gateman",
+   "about": "The guard at the gate who never sleeps — a scam-protection agent for aging parents that learns new fraud tricks every night at 2am. Built on Fly.io Sprites",
+   "made": "2026-12-26T16:54:35Z"
+  },
+  {
+   "id": 1512790848,
+   "repo": "frostyjay7813/show-me-the-source-hackmas",
+   "about": "AIF Trust Hack-mas prototype: bounded source verification, abstention, and a static replay of a real Fly Sprite run.",
+   "made": "2026-12-26T16:56:06Z"
+  },
+  {
+   "id": 1512797388,
+   "repo": "HugoIrfenz/ghost-of-projects-past",
+   "about": "A winter village for unfinished code. A Fly Sprite reads GitHub history, verifies OpenAI repairs, and lights up a cottage for every fix.",
+   "made": "2026-12-26T17:02:08Z"
+  },
+  {
+   "id": 1512799594,
+   "repo": "JodienX/garapan-radar",
+   "about": "Personal agent on a Fly.io Sprite that triages crypto and testnet opportunities for a phone-only, zero-capital operator. Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T17:04:10Z"
+  },
+  {
+   "id": 1512835687,
+   "repo": "q374082653-wq/pocket-butler",
+   "about": "Pocket Butler - personal agent on Fly.io Sprites, zero secrets",
+   "made": "2026-12-26T17:39:18Z"
+  },
+  {
+   "id": 1512838057,
+   "repo": "gantuo/pull-over-hackmas",
+   "about": "Pull Over! A knitted, read-only GitHub review planner for Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T17:41:39Z"
+  },
+  {
+   "id": 1512854394,
+   "repo": "oxkirisaki/understudy",
+   "about": "Personal agent on Fly.io Sprites that rehearses code & file edits in an isolated Linux namespace sandbox before touching real files.",
+   "made": "2026-12-26T17:57:30Z"
+  },
+  {
+   "id": 1512866280,
+   "repo": "Lucianowelle/nana-wont-stop",
+   "about": "An agent on a Fly.io Sprite that knits your GitHub activity into one endless, awful sweater.",
+   "made": "2026-12-26T18:09:32Z"
+  },
+  {
+   "id": 1512894025,
+   "repo": "sambeepbeep/dudo",
+   "about": "DUDO — bluffing dice opponent on a Fly Sprite with rewind-auditing",
+   "made": "2026-12-26T18:37:55Z"
+  },
+  {
+   "id": 1512897124,
+   "repo": "Danexhunter/release-rescuer-hackmas",
+   "about": "",
+   "made": "2026-12-26T18:41:08Z"
+  },
+  {
+   "id": 1512905353,
+   "repo": "hanhylee/deep-creator-sprite",
+   "about": "",
+   "made": "2026-12-26T18:49:59Z"
+  },
+  {
+   "id": 1512913997,
+   "repo": "ConWan30/qorhub-hackmas-sentry",
+   "about": "Personal zero-secret autonomous agent on Fly.io Sprites that checks post-quantum qor.bundle.v2 handoff receipts fail-closed through the Sprites GitHub Connector.",
+   "made": "2026-12-26T18:59:03Z"
+  },
+  {
+   "id": 1512914727,
+   "repo": "djpandit007/fly-io-hack-mas",
+   "about": "Fly.io Hack-mas competition codebase",
+   "made": "2026-12-26T18:59:52Z"
+  },
+  {
+   "id": 1512915851,
+   "repo": "Candy20261211/patchwork-agent",
+   "about": "Patchwork - a Sprite-hosted web agent that keeps every lesson on disk",
+   "made": "2026-12-26T19:01:01Z"
+  },
+  {
+   "id": 1512925031,
+   "repo": "ritamgit-alt/i-didnt-touch-anything",
+   "about": "I gave my dad a computer he can't break. Please break it. An agent on Fly.io Sprites, built for Hack-mas 2026.",
+   "made": "2026-12-26T19:11:05Z"
+  },
+  {
+   "id": 1512937448,
+   "repo": "DakaPhoenix/snowshift",
+   "about": "A personal agent that hands off unfinished work when your AI runs out of quota. Built for Fly.io Hack-mas.",
+   "made": "2026-12-26T19:24:34Z"
+  },
+  {
+   "id": 1512945993,
+   "repo": "daud9/bountyvault",
+   "about": "Personal disclosure agent on a Fly Sprite with Box connector. Fly Hackmas entry.",
+   "made": "2026-12-26T19:34:05Z"
+  },
+  {
+   "id": 1512964226,
+   "repo": "Joao-Pedro-AI-Visionary/farol",
+   "about": "Farol — a personal agent on a Fly.io Sprite that guards a daily AI-news pipeline: diagnoses stalls with a code-level decision table, repairs behind a checkpoint, verifies or rolls back, and grades its",
+   "made": "2026-12-26T19:54:31Z"
+  },
+  {
+   "id": 1512967849,
+   "repo": "rayhanmaulana040519-source/tinsel",
+   "about": "Tinsel — a personal GitHub chief-of-staff agent on Fly.io Sprites using Sprites connectors. Built for Hack-mas 2026.",
+   "made": "2026-12-26T19:58:44Z"
+  },
+  {
+   "id": 1513091417,
+   "repo": "631530416/afterhours-assistant",
+   "about": "AfterHours personal assistant agent on a Fly.io Sprite with GitHub connector — Hack-mas 2026",
+   "made": "2026-12-26T22:34:25Z"
+  },
+  {
+   "id": 1513094660,
+   "repo": "saheramr137/MySide-AI-Hackmas",
+   "about": "A personal AI workspace over shared business data. Fly.io Hack-mas 2026.",
+   "made": "2026-12-26T22:38:51Z"
+  },
+  {
+   "id": 1513106017,
+   "repo": "geekusa33/giveaway-hunter",
+   "about": "Personal agent on a Fly.io Sprite that finds legit giveaways, reads the official rules, and flags bot/agent bans. Never auto-enters. Fly.io Hack-mas entry.",
+   "made": "2026-12-26T22:54:33Z"
+  },
+  {
+   "id": 1513118594,
+   "repo": "festac-dev/hackmas-receipt",
+   "about": "",
+   "made": "2026-12-26T23:12:18Z"
+  },
+  {
+   "id": 1513120676,
+   "repo": "rogerramey4-blip/returns-desk",
+   "about": "Difficult customers try to break your spreadsheet before real ones ask for a refund. An agent on Fly.io Sprites, built for Hack-mas 2026.",
+   "made": "2026-12-26T23:15:20Z"
+  },
+  {
+   "id": 1513130311,
+   "repo": "Lazaar0089/domino-hackmas-2026",
+   "about": "",
+   "made": "2026-12-26T23:29:18Z"
+  },
+  {
+   "id": 1513139238,
+   "repo": "liu123-xu/orbitlab-hackmas-2026",
+   "about": "",
+   "made": "2026-12-26T23:42:19Z"
+  },
+  {
+   "id": 1513140014,
+   "repo": "DAVON-CEO/control-plane-scout",
+   "about": "Sprite-hosted agent that claims work from a project registry with a lease protocol, via a Sprites connector. Fly.io Hack-mas entry.",
+   "made": "2026-12-26T23:43:33Z"
+  },
+  {
+   "id": 1513143214,
+   "repo": "cent50rino/grandma-knits-the-news",
+   "about": "An AI grandma on a Fly.io Sprite reads the news every morning and knits the ugliest sweater she can about it.",
+   "made": "2026-12-26T23:48:28Z"
+  },
+  {
+   "id": 1513163770,
+   "repo": "Maivinh2507/shift-handoff-guard-hackmas",
+   "about": "Shift Handoff Guard — a fictional maintenance handoff evidence agent built for Fly.io Hack-mas 2026.",
+   "made": "2026-12-27T00:19:51Z"
+  },
+  {
+   "id": 1513167647,
+   "repo": "Oluwacutyp/devon-canary",
+   "about": "Devon composition-with-proof agent on a Fly Sprite — Hack-mas 2026",
+   "made": "2026-12-27T00:25:53Z"
+  },
+  {
+   "id": 1513174545,
+   "repo": "kairofrost/pilotlight",
+   "about": "A watchkeeper for a Fly.io org that lives on a Sprite and holds no keys",
+   "made": "2026-12-27T00:36:33Z"
+  },
+  {
+   "id": 1513174963,
+   "repo": "NGrey9/vaultsprite-hackmas",
+   "about": "VaultSprite — Zero-Leak Autonomous Box Document Compliance & Prompt-Injection-Proof Agent on Fly.io Sprites (Fly.io Hack-mas 2026)",
+   "made": "2026-12-27T00:37:14Z"
+  },
+  {
+   "id": 1513175119,
+   "repo": "umarhadi/try-it-later",
+   "about": "An agent that tries the GitHub repos you starred and never got around to. Built on Fly.io Sprites for Hack-mas 2026.",
+   "made": "2026-12-27T00:37:30Z"
+  },
+  {
+   "id": 1513179088,
+   "repo": "liu757ji-spec/shoebox-sprite-agent",
+   "about": "Shoebox: a personal receipt-reconciliation agent on a Fly.io Sprite, reading exports from Box via a Sprites connector.",
+   "made": "2026-12-27T00:43:42Z"
+  },
+  {
+   "id": 1513189256,
+   "repo": "hynsomking/hackmas-personal-agent",
+   "about": "Personal AI news & opportunity scout agent running on Fly.io Sprites (Hack-mas 2026)",
+   "made": "2026-12-27T00:58:59Z"
+  },
+  {
+   "id": 1513193774,
+   "repo": "mocatob/deadline-janitor",
+   "about": "A personal deadline triage agent built for Fly.io Hack-mas 2026. Runs on a Sprite with a Fly.io Machines connector; demo deployed on Fly.io.",
+   "made": "2026-12-27T01:06:15Z"
+  },
+  {
+   "id": 1513198848,
+   "repo": "licitraleonardo/stick-note-sprite",
+   "about": "Hack-mas 2026: an agent on a Fly.io Sprite that reads your Box folder and fills a sticky-note board while you are away.",
+   "made": "2026-12-27T01:14:12Z"
+  },
+  {
+   "id": 1513200208,
+   "repo": "Anthem9/boxsprite-sentinel",
+   "about": "BoxSprite Sentinel: Zero-key-leak personal Box document & ops agent built for Fly.io Hack-mas 2026 using Fly Sprites + the Box Sprites Connector.",
+   "made": "2026-12-27T01:16:18Z"
+  },
+  {
+   "id": 1513209475,
+   "repo": "nazoakasa/kaibunsho-agent",
+   "about": "Fly.io Hack-mas entry: a Sprite-resident agent that generates a daily Inmu-goroku preaching document by template synthesis and posts it to Discord via a Sprites connector.",
+   "made": "2026-12-27T01:31:07Z"
+  },
+  {
+   "id": 1513215662,
+   "repo": "kobe258174/fly-hackmas",
+   "about": "Freebie Hunter — personal agent on a Fly Sprite that hunts free API credits/VPS offers and filters card/region/window/auto-renew traps (Fly Hack-mas)",
+   "made": "2026-12-27T01:40:52Z"
+  }
+ ],
+ "shift": "2026-12-27T01:43:03.532Z"
+}

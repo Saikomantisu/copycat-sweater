@@ -1,0 +1,4 @@
+old-linda/
+node_modules/
+*.tmp
+deploy.env
